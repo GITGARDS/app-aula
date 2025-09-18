@@ -1,0 +1,39 @@
+<div class="container">
+  <div class="row">
+    <div class="col-lg-4"></div>
+
+    <div class="col-lg-4 centralizar topo">
+      <form [formGroup]="form" novalidate (ngSubmit)="onSubmit()">
+        <mat-card class="shipping-card" appearance="outlined"  >
+          <mat-card-header>
+            <mat-card-title>Autentique-se:</mat-card-title>
+          </mat-card-header>
+          <br />
+          <mat-card-content>
+            <div class="row">
+              <div class="col">
+                <mat-form-field class="full-width">
+                  <mat-label>Usuario</mat-label>                  
+                  <input matInput type="text" formControlName="usuario" />
+                </mat-form-field>
+              </div>
+            </div>
+            <br />
+            <div class="row">
+              <div class="col">
+                <mat-form-field class="full-width">                  
+                  <mat-label>Senha</mat-label>                  
+                  <input matInput type="password" formControlName="senha" />
+                </mat-form-field>
+              </div>
+            </div>
+          </mat-card-content>
+          <mat-card-actions>
+            <button matButton="elevated" color="primary" type="submit">Acessar</button>
+          </mat-card-actions>
+        </mat-card>
+      </form>
+    </div>
+    <div class="col-lg-4"></div>
+  </div>
+</div>

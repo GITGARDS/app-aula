@@ -1,0 +1,10 @@
+      @for (menu of menuItems; track $index) {
+      <a mat-list-item [routerLink]="[menu.rota]">{{ menu.label }}</a>
+      }
+
+        title = 'SISTEMA';
+
+  menuItems = [
+    { label: 'Carros', icon: 'directions_car', rota: '/admin/carros' },
+    { label: 'Marcas', icon: 'directions_car', rota: '/admin/marcas' },
+  ];
